@@ -11,6 +11,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+  .promo { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .promo a.card { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; text-decoration: none;
+    color: inherit; background: var(--sheet); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .promo a.card:hover { border-color: var(--accent); }
+  .promo .logo { width: 56px; height: 56px; border-radius: 12px; display: grid; place-items: center; }
+  .promo .logo img { width: 56px; height: 56px; border-radius: 12px; }
+  .promo .logo.firm { background: #10324a; color: #fff; font: 700 17px var(--display, sans-serif); letter-spacing: .02em; }
+  .promo h3 { margin: 0 0 4px; font-size: 20px; }
+  .promo p { margin: 0; font-size: 15px; color: var(--muted); }
+  .promo .go { display: inline-block; margin-top: 8px; font-weight: 600; color: var(--accent); }
+</style>
 </head>
 <body>
 <header>
@@ -153,6 +165,21 @@
       </div>
     </div>
   </section>
+
+  <div class="dim" aria-hidden="true"><span data-i18n="d-more">more</span></div>
+  <section id="more">
+    <h2 data-i18n="more-h">Also from the author</h2>
+    <div class="promo">
+      <a class="card" href="https://bimeasy.no">
+        <span class="logo"><img src="bimeasy-icon.svg" alt="" width="56" height="56"></span>
+        <span><h3>BIMEasy</h3><p data-i18n="pr-other">IFC viewer and model checker for Windows: combine models, find clashes and clearances, 2D plan with a PDF underlay. Free beta.</p><span class="go">bimeasy.no →</span></span>
+      </a>
+      <a class="card" href="https://ieconsult.no">
+        <span class="logo firm" aria-hidden="true">i.e.</span>
+        <span><h3>I.e. consult AS</h3><p data-i18n="pr-firm">Need HVAC or plumbing design? Early-phase assessments, detailed design of pipes and ventilation, and BIM in Revit. Centrally approved for sanitary, heating, cooling and air-handling installations.</p><span class="go">ieconsult.no →</span></span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer class="wrap">
@@ -176,6 +203,10 @@ const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
 const T = {
   no: {
+    "d-more": "mer",
+    "more-h": "Mer fra samme utvikler",
+    "pr-firm": "Trenger du VVS-prosjektering? Forprosjekt, detaljprosjektering av rør og ventilasjon, og BIM i Revit. Sentralt godkjent for prosjektering av sanitær-, varme-, kjøle- og luftbehandlingsanlegg.",
+    "pr-other": "IFC-viewer og modellsjekker for Windows: samle modeller, finn kollisjoner og for små avstander, 2D-plan med PDF under. Gratis beta.",
     "h1": "Rediger DWG-tegninger gratis.",
     "lead": "DraftEasy åpner, redigerer og lagrer AutoCAD DWG- og DXF-filer i Windows. Ingen abonnement, ingen prøveperiode, ingen vannmerke.",
     "download": "Last ned for Windows", "coffee-btn": "Fuel the next version", "version": "Versjon",
