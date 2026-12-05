@@ -63,6 +63,7 @@ header .wrap { display: flex; align-items: center; justify-content: space-betwee
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .btn svg { width: 20px; height: 20px; }
 .cta small { color: var(--muted); font-size: 14px; }
+.cta small.smartscreen { flex-basis: 100%; font-size: 13px; opacity: 0.85; }
 .facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
 .facts li { font-size: 14px; font-weight: 600; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--sheet); }
 

@@ -23,6 +23,7 @@
   .promo p { margin: 0; font-size: 15px; color: var(--muted); }
   .promo .go { display: inline-block; margin-top: 8px; font-weight: 600; color: var(--accent); }
 </style>
+<script data-goatcounter="https://drafteasy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header>
@@ -41,12 +42,13 @@
     <h1 data-i18n="h1">Edit DWG drawings for free.</h1>
     <p class="lead" data-i18n="lead">DraftEasy opens, edits and saves AutoCAD DWG and DXF files on Windows. No subscription, no trial period, no watermark.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="#">
+      <a class="btn primary" id="download" href="#" data-goatcounter-click="download">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Download for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="coffee-btn">Fuel the next version</a>
       <small><span data-i18n="version">Version</span> <span class="ver"></span> · Windows 10 / 11, 64-bit</small>
+      <small class="smartscreen" data-i18n="smartscreen">Windows may show “Windows protected your PC”: the installer is not code-signed yet. Click More info → Run anyway.</small>
     </div>
     <ul class="facts">
       <li data-i18n="f1">DWG and DXF</li>
@@ -140,6 +142,7 @@
       <details><summary data-i18n="q3">Will my drawing still open in AutoCAD?</summary><p data-i18n="a3">Yes. DraftEasy saves standard DWG and DXF in the version the file had, and keeps a .bak copy when it saves over a file. Keep backups of important drawings, as with any program.</p></details>
       <details><summary data-i18n="q4">What can it not do?</summary><p data-i18n="a4">It is a 2D editor: no 3D, no dynamic blocks or sheet sets. Hatching works inside closed polylines, rectangles and circles. See below what is new and what is not done yet.</p></details>
       <details><summary data-i18n="q5">Does it send anything over the internet?</summary><p data-i18n="a5">No. There is no account, no tracking and no automatic updates. The only internet use is installing ODA File Converter, and only if you choose it.</p></details>
+      <details><summary data-i18n="q6">Windows warns me when I install it. Is it safe?</summary><p data-i18n="a6">Windows SmartScreen warns about new programs that are not signed with a paid code-signing certificate. DraftEasy is not signed yet. Download it only from drafteasy.no (the file itself comes from GitHub), then click More info → Run anyway.</p></details>
     </div>
   </section>
 
@@ -155,7 +158,7 @@
         <span class="cur">CARD · APPLE PAY · GOOGLE PAY</span>
         <svg class="qr" viewBox="0 0 168 168" width="168" height="168" aria-hidden="true"><rect x="24" y="44" width="120" height="80" rx="10" fill="none" stroke="currentColor" stroke-width="5"/><rect x="24" y="62" width="120" height="14" fill="currentColor"/><rect x="38" y="96" width="34" height="8" rx="3" fill="currentColor"/></svg>
         <dl><dt data-i18n="to">To</dt><dd>Ilya Ershov</dd></dl>
-        <a class="pay-link" id="stripe-link" href="#" data-i18n="pay-card">Pay by card</a>
+        <a class="pay-link" id="stripe-link" href="#" data-goatcounter-click="support-card" data-i18n="pay-card">Pay by card</a>
       </div>
       <div class="card">
         <span class="cur">USD · EUR · REVOLUT</span>
@@ -196,8 +199,8 @@
 <script src="changelog.js"></script>
 <script>
 // ---- settings: change these when a new version is published ----------------
-const VERSION = "1.44";
-const DOWNLOAD_URL = "https://github.com/sparepilot/drafteasy.no/releases/download/v1.44/DraftEasy_Setup_1.44.exe";   // GitHub release: tag v1.44 with this file attached
+const VERSION = "1.46";
+const DOWNLOAD_URL = "https://github.com/sparepilot/drafteasy.no/releases/download/v1.46/DraftEasy_Setup_1.46.exe";   // GitHub release: tag v1.46 with this file attached
 // Stripe Payment Link (https://buy.stripe.com/...). While empty, the card payment box is hidden.
 const STRIPE_URL = "https://buy.stripe.com/eVq3cv5sldar5Cngop4Rq00";
 
@@ -240,6 +243,7 @@ const T = {
     "q3": "Åpnes tegningen fortsatt i AutoCAD?", "a3": "Ja. DraftEasy lagrer vanlig DWG og DXF i versjonen filen hadde, og tar en .bak-kopi når den lagrer over en fil. Ta sikkerhetskopier av viktige tegninger, som med alle programmer.",
     "q4": "Hva kan den ikke?", "a4": "Det er en 2D-editor: ikke 3D, ikke dynamiske blokker eller arksett. Skravur virker inne i lukkede polylinjer, rektangler og sirkler. Se nedenfor hva som er nytt og hva som ikke er gjort ennå.",
     "q5": "Sender den noe over internett?", "a5": "Nei. Ingen konto, ingen sporing og ingen automatiske oppdateringer. Internett brukes bare til å installere ODA File Converter, og bare hvis du velger det.",
+    "q6": "Windows advarer når jeg installerer. Er det trygt?", "a6": "Windows SmartScreen advarer mot nye programmer som ikke er signert med et betalt kodesigneringssertifikat. DraftEasy er ikke signert ennå. Last det bare ned fra drafteasy.no (selve filen kommer fra GitHub), og klikk Mer info → Kjør likevel.", "smartscreen": "Windows kan vise «Windows beskyttet PC-en din»: installasjonsprogrammet er ennå ikke kodesignert. Klikk Mer info → Kjør likevel.",
     "d-support": "støtte", "sup-h": "Fuel the next version", "sup-p": "DraftEasy er gratis og forblir gratis. Støtten går til nye kommandoer og rettelser i neste versjon.",
     "to": "Til", "phone": "Telefon", "bank": "Bank", "open-vipps": "Åpne i Vipps", "open-sbp": "Åpne betalingssiden",
     "alt-qr-vipps": "QR-kode for Vipps", "alt-qr-revolut": "QR-kode for Revolut", "alt-qr-sbp": "QR-kode for overføring via T-Bank eller Sberbank",
