@@ -42,12 +42,12 @@
     <h1 data-i18n="h1">Edit DWG drawings for free.</h1>
     <p class="lead" data-i18n="lead">DraftEasy opens, edits and saves AutoCAD DWG and DXF files on Windows. No subscription, no trial period, no watermark.</p>
     <div class="cta">
-      <a class="btn primary" id="download" href="#" data-goatcounter-click="download">
+      <a class="btn primary" id="download" href="https://github.com/sparepilot/drafteasy.no/releases/download/v1.46/DraftEasy_Setup_1.46.exe" data-goatcounter-click="download">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         <span data-i18n="download">Download for Windows</span>
       </a>
       <a class="btn" href="#support" data-i18n="coffee-btn">Fuel the next version</a>
-      <small><span data-i18n="version">Version</span> <span class="ver"></span> · Windows 10 / 11, 64-bit</small>
+      <small><span data-i18n="version">Version</span> <span class="ver">1.46</span> · Windows 10 / 11, 64-bit</small>
       <small class="smartscreen" data-i18n="smartscreen">Windows may show “Windows protected your PC”: the installer is not code-signed yet. Click More info → Run anyway.</small>
     </div>
     <ul class="facts">
@@ -188,7 +188,7 @@
 <footer class="wrap">
   <div class="titleblock">
     <div><small data-i18n="tb-project">Project</small><strong>DraftEasy</strong></div>
-    <div><small data-i18n="tb-version">Version</small><strong class="ver"></strong></div>
+    <div><small data-i18n="tb-version">Version</small><strong class="ver">1.46</strong></div>
     <div><small data-i18n="tb-scale">Scale</small><strong>1:1</strong></div>
     <div><small data-i18n="tb-drawn">Drawn by</small><strong>Ilya Ershov</strong></div>
   </div>
@@ -199,6 +199,7 @@
 <script src="changelog.js"></script>
 <script>
 // ---- settings: change these when a new version is published ----------------
+// (also update the download href and the .ver texts in the HTML above, so crawlers without JavaScript see them)
 const VERSION = "1.46";
 const DOWNLOAD_URL = "https://github.com/sparepilot/drafteasy.no/releases/download/v1.46/DraftEasy_Setup_1.46.exe";   // GitHub release: tag v1.46 with this file attached
 // Stripe Payment Link (https://buy.stripe.com/...). While empty, the card payment box is hidden.
